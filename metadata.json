@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CipherVault Secure Transfer",
+  "description": "A high-security file transfer application featuring SHA-256 hashing, client-side encryption simulation, and blockchain-inspired integrity logs.",
+  "requestFramePermissions": []
+}
